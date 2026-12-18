@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run C50_GSat_OOP01",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/C50_GSat_OOP01/bin/Debug/net10.0/C50_GSat_OOP01.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/C50_GSat_OOP01",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
